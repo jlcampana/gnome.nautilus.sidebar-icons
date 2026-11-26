@@ -11,7 +11,7 @@ else
     SUDO="sudo"
 fi
 
-for candidate in /usr/lib64/nautilus/extensions-4 /usr/lib/nautilus/extensions-4; do
+for candidate in /usr/lib64/nautilus/extensions-4 /usr/lib/*/nautilus/extensions-4 /usr/lib/nautilus/extensions-4; do
     if [ -f "$candidate/libnautilus-sidebar-icons.so" ]; then
         $SUDO rm -f "$candidate/libnautilus-sidebar-icons.so"
         echo "Borrado $candidate/libnautilus-sidebar-icons.so"

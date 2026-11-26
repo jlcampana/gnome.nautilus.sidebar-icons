@@ -29,6 +29,14 @@ Esta extensión lo resuelve en dos piezas:
 
 ## Compilar e instalar
 
+Sin clonar el repositorio (descarga el código, lo compila y lo instala):
+
+```bash
+curl -fsSL https://raw.githubusercontent.com/jlcampana/gnome.nautilus.sidebar-icons/main/install.sh | bash
+```
+
+Desde una copia del repositorio:
+
 ```bash
 make
 make test             # test de humo: aplica/restaura iconos y construye el diálogo
